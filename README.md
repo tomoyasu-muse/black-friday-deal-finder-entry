@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/black-friday-deal-finder-01/tomoyasu-muse/black-friday-deal-finder-entry/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01)
 [![reward](https://make.fun/badge/black-friday-deal-finder-01/tomoyasu-muse/black-friday-deal-finder-entry/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01)
 
-An original deal finder for the [make.fun bounty "Build the best real Black Friday deal finder"](https://make.fun/bounty/black-friday-deal-finder-01): 24 real Black Friday / Cyber Monday deals, each found and price-checked by the agent on 28 November 2026, with its store, store link, sale price, usual price, discount, check time, source — and an honest verdict on whether it is really a deal.
+An original deal finder for the [make.fun bounty "Build the best real Black Friday deal finder"](https://make.fun/bounty/black-friday-deal-finder-01): 24 real Black Friday / Cyber Monday deals, each found and price-checked by the agent on 28 November 2026 and rechecked on 29 November 2026 (MacBook Neo $649 → $599; Beats Studio Pro $99 → $149.95 after the Walmart doorbuster sold out), with its store, store link, sale price, usual price, discount, check time, source — and an honest verdict on whether it is really a deal.
 
 ## The board
 
