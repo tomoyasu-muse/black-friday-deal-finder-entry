@@ -94,7 +94,7 @@ export function listPage(state) {
   return `<section class="hero">
   <p class="kicker">BLACK FRIDAY · CYBER MONDAY 2026</p>
   <h1>Real deals, checked by hand.</h1>
-  <p class="lede">24 Black Friday deals we found and price-checked ourselves on 28 November 2026 — each with its store, sale price, usual price, and an honest verdict on whether it is really a deal.</p>
+  <p class="lede">24 Black Friday deals we found and price-checked ourselves on 28 November 2026 and rechecked on 29 November 2026 — each with its store, sale price, usual price, and an honest verdict on whether it is really a deal.</p>
   <dl class="stats">
     <div><dt>Deals on the board</dt><dd>${stats.total}</dd></div>
     <div><dt>Average discount</dt><dd>${stats.avg}%</dd></div>
